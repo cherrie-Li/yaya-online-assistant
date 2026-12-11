@@ -279,7 +279,7 @@ class TestPhase2To4SecuritySuite(unittest.TestCase):
         deltas = [e["data"].get("delta", "") for e in events if e["event"] == "text_delta"]
         full_text = "".join(deltas)
         self.assertIn("温馨提示", full_text)
-        self.assertIn("惠购平台规则知识库", full_text)
+        self.assertIn("芽芽在线平台规则知识库", full_text)
 
     # =========================================================================
     # 5. 阶段四：全链路综合安全验收闭环
